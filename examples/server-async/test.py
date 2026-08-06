@@ -5,6 +5,8 @@ import urllib.parse
 import requests
 
 
+import utils.transport
+import utils.session
 SERVER_URL = "http://localhost:8500/api/diffusers/inference"
 BASE_URL = "http://localhost:8500"
 DOWNLOAD_FOLDER = "generated_images"
